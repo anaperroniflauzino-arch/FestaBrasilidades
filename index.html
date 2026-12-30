@@ -1,13 +1,219 @@
+
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Convite 25 — Brasilidades</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jujuba 25 | Made in Brazil 🇧🇷</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5ead6;
+  color: #203923;
+  font-family: Georgia, serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 38px;
+  color: #176b3a;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #176b3a;
+}
+
+p {
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+.convite {
+  width: 100%;
+  box-shadow: 0 5px 20px #0002;
+}
+
+.botao {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  margin: 12px 0;
+  border: none;
+  border-radius: 30px;
+  background: #176b3a;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.botao:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+.amarelo {
+  background: #e9b72e;
+  color: #222;
+}
+
+.card {
+  background: #fff9ed;
+  border-radius: 20px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 5px 20px #0001;
+}
+
+.detalhes {
+  display: none;
+}
+
+.detalhes.aberto {
+  display: block;
+  animation: aparecer 0.5s;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  margin-top: 30px;
+  padding: 20px;
+  color: #176b3a;
+}
+</style>
 </head>
+
 <body>
- <main>
-    <h1>Convite 25 — Brasilidades</h1>
-    <p>13 de março, 13h</p>
-  </main>
+
+<div class="container">
+
+<header>
+  <h1>Jujuba faz 25! 🇧🇷</h1>
+  <p>Made in Brazil • Brasilidades • Alegria</p>
+</header>
+
+<img
+  class="convite"
+  src="assets/convite-capa.png"
+  alt="Convite de aniversário da Jujuba"
+>
+
+<div class="card">
+
+  <h2>Deixe a vida te levar até o meu aniversário!</h2>
+
+  <p>
+    Venha comemorar comigo do jeito que eu amo:
+    cerveja gelada, pagode ao vivo, piscina e muita risada!
+  </p>
+
+  <h2>📅 13 de março</h2>
+  <h2>🕐 13 horas</h2>
+
+  <a
+    class="botao"
+    href="https://www.google.com/maps/search/?api=1&query=Rua+Terceiro+Sargento+Sandro+Ribeiro+Leite+210+Potiguara+Itu+SP"
+    target="_blank"
+  >
+    📍 Abrir localização no Maps
+  </a>
+
+  <button
+    class="botao amarelo"
+    onclick="mostrarDetalhes()"
+  >
+    🎁 Detalhes da festa
+  </button>
+
+  <div class="detalhes" id="detalhes">
+
+    <img
+      src="assets/detalhes-festa.png"
+      alt="Detalhes do aniversário"
+    >
+
+    <p>🍖 Levar 1 kit churrasco</p>
+    <p>🥤 Sua bebida preferida</p>
+    <p>🩱 Traje de banho</p>
+
+  </div>
+
+</div>
+
+<div class="card">
+
+  <h2>💚 Confirme sua presença</h2>
+
+  <p>
+    Quero saber se você vai comemorar comigo!
+    Confirme sua presença pelo formulário.
+  </p>
+
+  <a
+    class="botao"
+    href="https://forms.google.com/"
+    target="_blank"
+  >
+    🎉 Confirmar presença
+  </a>
+
+  <p>
+    Estou te esperando para celebrar meus 25 anos!
+  </p>
+
+</div>
+
+<footer>
+  Made in Brazil 🇧🇷<br>
+  Jujuba • 25 anos
+</footer>
+
+</div>
+
+<script>
+function mostrarDetalhes() {
+  const detalhes = document.getElementById("detalhes");
+  detalhes.classList.toggle("aberto");
+
+  if (detalhes.classList.contains("aberto")) {
+    detalhes.scrollIntoView({
+      behavior: "smooth",
+      block: "center"
+    });
+  }
+}
+</script>
+
 </body>
 </html>
